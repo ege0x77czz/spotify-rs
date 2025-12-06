@@ -1,0 +1,19 @@
+[package]
+name = "spotify-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["ege0x77czz <https://github.com/ege0x77czz>"]
+description = "a lightweight rust wrapper for the spotify web api"
+license = "MIT"
+repository = "https://github.com/ege0x77czz/spotify-rs"
+keywords = ["spotify", "api", "music", "wrapper"]
+categories = ["api-bindings", "web-programming"]
+
+[dependencies]
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1.0", features = ["full"] }
+urlencoding = "2.1"
+
